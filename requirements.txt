@@ -1,0 +1,5 @@
+rembg[cli]
+onnxruntime-gpu
+tqdm
+Pillow
+opencv-python

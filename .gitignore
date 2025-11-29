@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Generated Output folders
+output/
+output_resized_*/
+Fav/
+ffmpegFrameExtract/output/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
